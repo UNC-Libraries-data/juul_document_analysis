@@ -38,6 +38,10 @@ To further help simplify conversions, there is a csv_to_parquet helper function 
 
 ## Changelog
 
+### 2026-11-18
+- **Security audit** via `uv audit` against the OSV advisory database — no known vulnerabilities found across 113 packages after the update below.
+- **Updated `tornado`** 6.6 → 6.6.1 to address [GHSA-5cjw-f85j-cv6r / CVE-2026-126347](https://nvd.nist.gov/vuln/detail/CVE-2026-126347), an open redirect via triple-slash redirect paths. `tornado` is a transitive dependency via `ipykernel`.
+
 ### 2026-07-14
 - **Migrated package manager from Poetry to [uv](https://docs.astral.sh/uv/)** — replaced `pyproject.toml` Poetry format with PEP 621 standard and switched build backend to Hatchling; `poetry.lock` replaced by `uv.lock`. Install dependencies with `uv sync`.
 - **Audited all dependencies** via `uv audit` against the OSV advisory database — no known vulnerabilities found across 113 packages.
